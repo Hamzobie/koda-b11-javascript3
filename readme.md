@@ -4,10 +4,10 @@
 flowchart TB
 
 start@{shape : sm-circ, label : start}
-celcius@{shape: lean-r, label : Celcius}
-R@{shape: rect, label : Reamur= 4 / 5 * Celcius}
-F@{shape: rect, label : Fahrenheit= (9 / 5 * Celcius) + 32}
-K@{shape: rect, label : Kelvin= Celcius + 273}
+celcius@{shape: lean-r, label : celcius}
+R@{shape: rect, label : reamur= 4 / 5 * celcius}
+F@{shape: rect, label : fahrenheit= (9 / 5 * celcius) + 32}
+K@{shape: rect, label : kelvin= celcius + 273}
 container@{label: "hasilKonversi = [reamur, fahrenheit, kelvin]"}
 output@{shape: lean-r, label : hasilKonversi}
 stop@{shape: framed-circle, label : Stop}
