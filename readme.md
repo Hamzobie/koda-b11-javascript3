@@ -1,7 +1,7 @@
 ### Flowchart
 
 ```mermaid
-flowchart TB
+flowchart LR
 
 start@{shape : sm-circ, label : start}
 celcius@{shape: lean-r, label : celcius}
@@ -12,12 +12,6 @@ container@{label: "hasilKonversi = [reamur, fahrenheit, kelvin]"}
 output@{shape: lean-r, label : hasilKonversi}
 stop@{shape: framed-circle, label : Stop}
 
-start--->celcius--->R
-celcius--->F
-celcius--->K
-R--->container
-F--->container
-K--->container
-container--->output
-output--->stop
+start--->celcius--->R--->K--->F--->container--->output--->stop
+
 ```
